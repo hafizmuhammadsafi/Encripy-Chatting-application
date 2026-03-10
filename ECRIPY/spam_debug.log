@@ -1,0 +1,52 @@
+Input: Claim you won the price i am from x company and click on link Claim you won the price i am from x company and click on link, Prediction: 1
+Input: Claim you won the prize, Prediction: 1
+Input: Hello, how are you?, Prediction: 0
+Input: Click here to win money NOW!, Prediction: 0
+Input: See you tomorrow, Prediction: 0
+Input: Claim you won the price i am from x company and click on link Claim you won the price i am from x company and click on link., Prediction: 1
+Input: Claim you won the price i am from x company and click on link Claim you won the price i am from x company and click on link., Prediction: 1
+Input: Hello, Prediction: 0
+Input: Hi, Prediction: 0
+Input: Claim Prize Lottery, Prediction: 1
+Error in predict_spam: 'charmap' codec can't encode characters in position 7-8: character maps to <undefined>
+Input: Claim you won the price i am from x company and click on link Claim you won the price i am from x company and click on link., Prediction: 1
+Input: I love you, Prediction: 0
+Input: i love you and claim link, Prediction: 1
+Input: hi, Prediction: 0
+Input: please click this link, Prediction: 0
+Input: click the link to won prize, Prediction: 1
+Input: Claim you won the price i am from x company and click on link Claim you won the price i am from x company and click on link, Prediction: 1
+Input: hello, Prediction: 0
+Input: click this link to get 50000000000, Prediction: 0
+Input: click this link to get free prize, Prediction: 1
+Input: HELLO NIGGA, Prediction: 0
+Input: FUCK YOU, Prediction: 0
+Input: I LOVE SOMEONE, Prediction: 0
+Input: you are the best man, Prediction: 0
+Input: SUP NIGGA, Prediction: 0
+Input: I will kill you, Prediction: 0
+Input: waking now, so lazy and very worry ..., Prediction: 0
+Input: waking now, so lazy and very worry ..., Prediction: 0
+Input: I love you man, Prediction: 0
+Input: okay, Prediction: 0
+Input: EKKAASD, Prediction: 0
+Input: FUCK, Prediction: 0
+Input: click this link to get free prize, Prediction: 1
+Input: Hello Bro, Prediction: 0
+Input: Hello Bro, Prediction: 0
+Input: Claim Prize, Lottry Link, Prediction: 1
+Input: I LOVE YOU 5 STAR, Prediction: 0
+Input: Hello, Prediction: 0
+Input: Hello, Prediction: 0
+Input: Hello, Prediction: 0
+Input: Hello, Prediction: 0
+Input: hi, Prediction: 0
+Input: Hello, Prediction: 0
+Input: Link, Win, Prize, Claim, Prediction: 1
+Input: I like NUTECH, Prediction: 0
+Input: Hello, Prediction: 0
+Input: I like NUTECH, Prediction: 0
+Input: Hello, Prediction: 0
+Input: Claim Prize Lottery Link, Prediction: 1
+Input: I love NUTECH, Prediction: 0
+Input: I hate NUTECH, Prediction: 0
